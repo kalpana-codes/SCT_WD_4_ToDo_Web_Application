@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+   background: linear-gradient(135deg, #41295a, #2F0743);
+}
+
+.container{
+    background:#fff;
+    padding:30px;
+    width:90%;
+    max-width:700px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-section{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.input-section input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.input-section button{
+    padding:10px 20px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.input-section button:hover{
+    background:#1d4ed8;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    background:#f3f4f6;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.task-buttons button{
+    margin-left:5px;
+    padding:6px 10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.complete-btn{
+    background:green;
+    color:white;
+}
+
+.edit-btn{
+    background:orange;
+    color:white;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+}
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.controls button {
+    padding: 8px 14px;
+    border: none;
+    background: #4b0082;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #6a0dad;
+}
+
+#taskCounter {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+.footer{
+    text-align:center;
+    margin-top:15px;
+    color:#555;
+    font-size:14px;
+}
